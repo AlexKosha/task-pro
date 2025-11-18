@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 export const instance = axios.create({
-  baseURL: 'https://task-pro-7x3t.onrender.com',
+  baseURL: 'https://task-pro-goit-rest-api-2024.onrender.com',
 });
 
 export const setToken = token => {
@@ -9,7 +9,6 @@ export const setToken = token => {
 };
 
 export const deleteToken = () => {
-  //   delete instance.defaults.headers.common['Authorization'];
   instance.defaults.headers.common.Authorization = '';
 };
 
