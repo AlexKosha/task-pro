@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunktask_pro=self.webpackChunktask_pro||[]).push([[581],{1581:(s,a,t)=>{t.d(a,{A:()=>c});t(5043);const c=t.p+"static/media/sprite.53f36a3994f99708228a7d7ba92104cc.svg"}}]);
+//# sourceMappingURL=581.8470bb94.chunk.js.map
